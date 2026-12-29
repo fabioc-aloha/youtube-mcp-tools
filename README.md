@@ -191,3 +191,17 @@ order: npm package, then MCP Registry manifest. It uses npm trusted publishing
 and GitHub OIDC for the Registry; no repository secrets are required. Publish
 the VS Code companion VSIX separately through the Visual Studio Marketplace
 publisher portal.
+
+## Related projects
+
+By the same author:
+
+- [Freddy Method DJ](https://github.com/fabioc-aloha/freddy-method-dj):
+  the Spotify, YouTube, and Apple Music DJ skills for Muse. Its
+  YouTube Research and VJ skills run on this server.
+- [Alex ACT ONE: Muse edition](https://github.com/fabioc-aloha/Alex_ACT_ONE_Muse):
+  the critical thinking framework for Muse, which also ships
+  the YouTube Research skill as a muse-only skill.
+- [Muse Toolbox](https://github.com/fabioc-aloha/muse-toolbox):
+  a community hub for Muse maintenance rituals, custom
+  connectors, skills, and patterns.
